@@ -2,7 +2,7 @@
 
 Classifies tweets about US airlines as **negative, neutral or positive** using classical machine learning and an NLP preprocessing pipeline. Built as a final Machine Learning project (Data Science), with a Streamlit demo app.
 
-![App demo](images/app_demo.png)
+![App demo](images/app_demo_1.png)
 
 ## Dataset
 [Twitter US Airline Sentiment](https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment) (Kaggle): 14,640 tweets about 6 US airlines. After removing 213 duplicates and 33 empty tweets, 14,394 tweets remain. The classes are imbalanced (63% negative, 21% neutral, 16% positive).
